@@ -1,103 +1,77 @@
-# Сингулярность (Singularity Mod) — v1.3.0
+# Singularity (singularity-mod)
 
-Огромный пак экзотической физики для Mindustry. Материя и сингулярности,
-антиматерия и квантовая жидкость, жидкий воздух и фотонный поток корпорации
-«Дельта-2». Тяжёлая артиллерия, стены с энергощитами, сверхскоростные
-конвейеры и гигантские боевые корабли.
+A Mindustry mod about **exotic physics**: singular reactors, antimatter and dark-matter generators, quantum logistics and inter-dimensional ships. It also rebuilds the game's main menu with a custom layout, animated background, logo animation and its own soundtrack.
 
-## Установка
+![Singular reactor](docs/preview-reactor.jpg)
 
-1. Скачайте `singularity-mod.zip`.
-2. В Mindustry откройте **Моды → Импортировать мод → Выбрать .zip**.
-3. Активируйте мод. Требуется Mindustry **160+**.
+## Contents
 
-## Предметы
+The mod ships **44 block definitions, 12 items, 3 liquids and 8 units**, plus a fully customised interface.
 
-| Предмет | Цвет | Статус |
-|---|---|---|
-| Материя | `a06cff` | Базовый ресурс, переплавляется из меди/свинца/титана |
-| Сингулярность | `6a2cff` | Топливо реактора, боеприпас, материал юнитов |
-| Антиматерия | `ff00a0` | Взрывчатое топливо и боеприпас |
-| Тёмная материя | `2b2b4a` | Силовые поля, оружие, расщепление в ресурсы |
-| Тёмная энергия | `6a3ad0` | Концентрированная энергия пустоты |
-| Звезда | `ffdd55` | Мини-звезда из Пожирателя звёзд |
-| U-Сингулярность | `ff7b00` | Улучшенная сингулярность |
-| Затвердевшая квантовая жидкость | `00c8ff` | Топливо, боеприпас |
-| Данные/Записи/Отчёты «Дельта-2» | — | Квестовая ветка фотонного потока |
+**Blocks & production**
+- Singular reactors and exotic-energy generators (antimatter, dark matter)
+- Quantum logistics — conveyor and liquid lines with the mod's own look
+- Defence: turrets with custom laser effects
+- Cores, factories and support structures
 
-## Жидкости
+**Units**
+- 8 units, including interstellar cruisers and heavy combat ships
+- Custom weapon behaviour and effects for the mod's ships
 
-| Жидкость | Цвет | Назначение |
-|---|---|---|
-| Квантовая жидкость | `00d4ff` | Генерация антиматерии, квантовые генераторы |
-| Жидкий воздух | `bfe8ff` | Ловушка → воздушный сжиматель |
-| Фотонный поток | `ffe066` | Фотонные реакторы, межвселенские двигатели |
+**Interface**
+- Reworked main menu: two columns of buttons arranged around the Singularity symbol
+- Expandable sub-menus — click a button to open its branch, click it again to close
+- Animated "3D" tunnel background and frame-by-frame animated logo
+- Menu soundtrack (only in the main menu, paused in game)
+- Custom mouse cursor, loading screen styling and a violet accent palette
 
-## Производственные цепочки
+## Screenshots
 
-### Базовая
+| | |
+|---|---|
+| ![Quantum](docs/preview-quantum.jpg) | ![Turrets](docs/preview-turrets.jpg) |
+| ![Fleet](docs/preview-fleet.jpg) | ![Dark matter](docs/preview-darkmatter-wall.jpg) |
+| ![Black hole](docs/preview-blackhole.jpg) | ![Crawler](docs/preview-crawler.jpg) |
+
+## Requirements
+
+- **Mindustry 160.7 – 160.8** (desktop build)
+- No other mods or libraries required
+
+## Installation
+
+1. Download `singularity-mod.zip` from the [Releases](https://github.com/murderdronesfanur-tech/singularity-mod/releases) page.
+2. Copy the archive into the game's mods folder:
+   - **Windows:** `%APPDATA%\Mindustry\mods`
+   - **Linux:** `~/.local/share/Mindustry/mods`
+   - **macOS:** `~/Library/Application Support/Mindustry/mods`
+3. Start Mindustry — the mod is picked up automatically. If it is not, enable it in **Mods → Imported**.
+
+**From source:** clone this repository into the mods folder as `singularity-mod` (the folder must contain `mod.json`).
+
+## Repository layout
+
 ```
-Материевый генератор (3 бл.)
-  ├─ meдь + свинец + титан → материя (x4)
-  └─ Сжиматель → сингулярность
-        └─ Сингулятивный реактор (90 000 э/с)
-```
-
-### Квантовая
-```
-Квантовый расщепитель: вода → квантовая жидкость
-  ├─ Генератор антиматерии: материя + квант. жидкость → антиматерия
-  ├─ Квантовый мешатель: титан + квант. жидкость → затвердевшая квант. жидкость
-  │     └─ Квантовый генератор (7000 э/с)
-  └─ Квантовый бур (tier 4)
-```
-
-### Воздушная
-```
-Воздушная ловушка: воздух → жидкий воздух
-  └─ Воздушный сжиматель → сингулярность (медленно)
-```
-
-### Тёмная ветка
-```
-Завод тёмной материи: антиматерия + материя → тёмная материя
-  ├─ Расщепитель тёмной материи: → медь/свинец/кремний
-  ├─ Генератор тёмной энергии: → тёмная энергия
-  └─ Пожиратель звёзд → Звезда → Генератор чёрных дыр → U-Сингулярность
+content/   blocks, items, liquids, units  (JSON definitions)
+scripts/   menu, effects, cursor, music   (10 JS files)
+sprites/   block, unit and UI graphics
+sounds/    menu soundtrack
+docs/      preview screenshots
+icon.png   mod icon
+mod.json   mod metadata
 ```
 
-## Оборона
+## Notes
 
-| Турель | Размер | Особенность |
-|---|---|---|
-| РЕКРУТ | 2 | Средний класс, снаряды surge alloy |
-| ВЕЧНОСТЬ | 3 | Ультрабыстрый лазер на антиматерии |
-| Рельсотрон | 4 | Толстый фиолетовый луч |
-| НУВАГРАД | 3 | Тяжёлая артиллерия тёмной материи |
-| АБСОЛЮТНЫЙ РЕШАТЕЛЬ | 4 | Сгустки сингулярности, осколки |
-| НОВАЯ ЭРА | 5 | 30 000 урона, осколки тёмной материи |
-| Рельсотрон II | 5 | U-сингулярность |
-| СВЕРХНОВАЯ | 7 | Ракеты с мини-звёздами |
+- Menu music plays in the main menu only and is paused while a game is running.
+- The custom menu replaces the vanilla button column; the mod keeps all standard menu actions (custom game, join, campaign, schematics, maps, research, mods, language, settings, controls, quit).
+- Effects use the mod's own rendering code, so they may differ slightly from vanilla visuals.
 
-Стены: антиматерия (прочность 6000 + щит 3000), тёмная материя
-(прочность 20000 + щит 20000).
+## Credits
 
-## Юниты
+- **Author:** MultiTool
+- **Idea & concept:** ultra Dustry
 
-| Юнит | Тип | Прочность | Особенность |
-|---|---|---|---|
-| ЦИН | mech | 300 | Разведчик и строитель ядра |
-| КАРВОШЕР | flying | 35 000 | Гиперлазер, чёрная дыра |
-| Межвселенский ползун | tank | 85 000 | Полный арсенал оружия |
-| НИВАГРУД | flying | 102 000 | Рой пушек + артиллерия |
-| Корабль неизв. технологий | flying | 185 000 | Аномальные технологии |
-| КОЛОСС | flying | 320 000 | Двухкорпусный крейсер |
-| Крейсер «Дельта-2» | flying | 420 000 | Флагман фотонного потока |
+## Version
 
-## Ядро «Сингулярность»
-
-Чёрная дыра в центре базы. Размер 5, ёмкость 8000, +20 к лимиту юнитов,
-внутри живёт робот-паучок ЦИН.
-
----
-Автор: MultiTool. Пак «Сингулярность», v1.3.0.
+`1.4.1` · minimum game version `160`
