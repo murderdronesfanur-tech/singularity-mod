@@ -1,0 +1,11 @@
+{
+  "name": "Quantum Fluid",
+  "localizedName": "Квантовая жидкость",
+  "description": "Квантовая жидкость, получаемая расщеплением воды. Нужна для генерации антиматерии.",
+  "color": "00d4ff",
+  "gas": false,
+  "temperature": 0.5,
+  "viscosity": 0.6,
+  "explosiveness": 0.2,
+  "heatCapacity": 0.4
+}

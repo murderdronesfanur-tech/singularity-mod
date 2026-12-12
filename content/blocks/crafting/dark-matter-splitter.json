@@ -1,0 +1,40 @@
+{
+  "type": "GenericCrafter",
+  "name": "Dark Matter Splitter",
+  "localizedName": "Расщепитель тёмной материи",
+  "description": "Раскалывает тёмную материю на базовые ресурсы: медь, свинец и кремний. Универсальный переработчик.",
+  "health": 1800,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 350 },
+    { "item": "lead", "amount": 300 },
+    { "item": "graphite", "amount": 250 },
+    { "item": "silicon", "amount": 280 },
+    { "item": "titanium", "amount": 220 },
+    { "item": "dark-matter", "amount": 60 }
+  ],
+  "category": "crafting",
+  "research": "dark-matter-forge",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 120,
+  "consumes": {
+    "power": 500,
+    "items": {
+      "items": [
+        { "item": "dark-matter", "amount": 1 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "copper", "amount": 6 },
+    { "item": "lead", "amount": 5 },
+    { "item": "silicon", "amount": 3 }
+  ],
+  "itemCapacity": 60,
+  "craftEffect": "shockwave",
+  "updateEffect": "formsmoke",
+  "updateEffectChance": 0.06,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

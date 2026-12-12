@@ -1,0 +1,47 @@
+{
+  "type": "flying",
+  "name": "Solver",
+  "localizedName": "ХОСТ/SOLVER",
+  "description": "Чёрный корабль-строитель среднего класса с жёлтым символом в центре. Строит почти мгновенно, добывает любую руду, кроме тория.",
+  "health": 10000,
+  "armor": 12,
+  "speed": 2.6,
+  "accel": 0.12,
+  "drag": 0.05,
+  "hitSize": 46,
+  "flying": true,
+  "playerControllable": true,
+  "itemCapacity": 600,
+  "mineSpeed": 45,
+  "mineTier": 2,
+  "buildSpeed": 50,
+  "buildRange": 700,
+  "engineSize": 3.2,
+  "engineOffset": 22,
+  "trailLength": 6,
+  "weapons": [
+    {
+      "name": "solver-cannon",
+      "x": 16,
+      "y": -6,
+      "mirror": true,
+      "rotate": true,
+      "reload": 26,
+      "shootCone": 12,
+      "inaccuracy": 2,
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 100,
+        "speed": 9,
+        "lifetime": 45,
+        "width": 5,
+        "height": 9,
+        "shootEffect": "shootSmall",
+        "hitEffect": "hitBulletSmall",
+        "trailColor": "ffe24d",
+        "trailLength": 4,
+        "trailWidth": 2
+      }
+    }
+  ]
+}

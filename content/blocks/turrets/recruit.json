@@ -1,0 +1,44 @@
+{
+  "type": "ItemTurret",
+  "name": "Recruit",
+  "localizedName": "РЕКРУТ",
+  "description": "Надёжная турель среднего класса. Стреляет снарядами из кинетического сплава — золотые болванки с хорошим уроном и скоростью.",
+  "health": 1200,
+  "size": 2,
+  "requirements": [
+    { "item": "copper", "amount": 120 },
+    { "item": "lead", "amount": 100 },
+    { "item": "graphite", "amount": 60 },
+    { "item": "silicon", "amount": 80 }
+  ],
+  "category": "turret",
+  "research": "duo",
+  "reload": 30,
+  "range": 220,
+  "shootCone": 12,
+  "inaccuracy": 4,
+  "recoil": 2,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shoot",
+  "ammoTypes": {
+    "surge-alloy": {
+      "type": "BasicBulletType",
+      "sprite": "singularity-mod-recruit-bullet",
+      "backSprite": "singularity-mod-recruit-bullet-back",
+      "damage": 65,
+      "speed": 5.5,
+      "lifetime": 40,
+      "splashDamage": 25,
+      "splashDamageRadius": 24,
+      "shootEffect": "shootSmall",
+      "smokeEffect": "shootSmallSmoke",
+      "hitEffect": "hitBulletSmall",
+      "despawnEffect": "hitBulletSmall",
+      "width": 12,
+      "height": 12,
+      "frontColor": "ffd000",
+      "backColor": "ffb700"
+    }
+  }
+}

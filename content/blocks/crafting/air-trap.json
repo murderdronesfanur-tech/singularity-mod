@@ -1,0 +1,27 @@
+{
+  "type": "GenericCrafter",
+  "name": "Air Trap",
+  "localizedName": "Воздушная ловушка",
+  "description": "Конденсирует атмосферный воздух в жидкий воздух. Медленно, но бесплатно.",
+  "health": 360,
+  "size": 2,
+  "requirements": [
+    { "item": "copper", "amount": 70 },
+    { "item": "lead", "amount": 60 },
+    { "item": "graphite", "amount": 40 }
+  ],
+  "category": "crafting",
+  "research": "quantum-splitter",
+  "hasPower": true,
+  "hasItems": false,
+  "hasLiquids": true,
+  "craftTime": 120,
+  "consumes": {
+    "power": 30
+  },
+  "outputLiquid": { "liquid": "air", "amount": 0.08 },
+  "liquidCapacity": 30,
+  "craftEffect": "vapor",
+  "updateEffect": "vapor",
+  "updateEffectChance": 0.05
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Air",
+  "localizedName": "Жидкий воздух",
+  "description": "Сжатый до жидкого состояния воздух. Ловится воздушной ловушкой и нужен для воздушного сжимателя.",
+  "color": "bfe8ff",
+  "gas": true,
+  "temperature": 0,
+  "viscosity": 0.2,
+  "explosiveness": 0,
+  "heatCapacity": 0.3
+}

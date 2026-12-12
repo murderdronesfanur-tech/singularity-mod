@@ -1,0 +1,25 @@
+{
+  "type": "CoreBlock",
+  "name": "Solver Core",
+  "localizedName": "Ядро Солвер",
+  "description": "Новая итерация ядра. Огромный запас ресурсов и собственный корабль-строитель ХОСТ/SOLVER.",
+  "health": 50000,
+  "size": 4,
+  "requirements": [
+    { "item": "universe-plate", "amount": 400 },
+    { "item": "copper", "amount": 3000 },
+    { "item": "lead", "amount": 2500 },
+    { "item": "titanium", "amount": 2000 },
+    { "item": "thorium", "amount": 1500 },
+    { "item": "silicon", "amount": 1800 },
+    { "item": "surge-alloy", "amount": 900 }
+  ],
+  "category": "effect",
+  "research": "core-singularity",
+  "itemCapacity": 56000,
+  "unitCapModifier": 30,
+  "unitType": "solver",
+  "thrusterLength": 70,
+  "alwaysUnlocked": false,
+  "hasItems": true
+}

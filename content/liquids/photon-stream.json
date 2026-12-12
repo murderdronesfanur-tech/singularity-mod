@@ -1,0 +1,12 @@
+{
+  "name": "Photon Stream",
+  "localizedName": "Фотонный поток",
+  "description": "Сверхнасыщенный поток света, извлечённый из кремния корпорацией «Дельта-2». Питает фотонные реакторы и межвселенские двигатели.",
+  "color": "ffe066",
+  "gas": false,
+  "temperature": 0.9,
+  "viscosity": 0.1,
+  "explosiveness": 0.4,
+  "heatCapacity": 0.1,
+  "lightColor": "ffd24a"
+}

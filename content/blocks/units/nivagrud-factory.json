@@ -1,0 +1,39 @@
+{
+  "type": "UnitFactory",
+  "name": "Nivagrud Factory",
+  "localizedName": "Фабрика НИВАГРУДА",
+  "description": "Собирает воздушный крейсер НИВАГРУД из тёмной материи, тёмной энергии и сингулярностей.",
+  "health": 5000,
+  "size": 5,
+  "requirements": [
+    { "item": "copper", "amount": 2500 },
+    { "item": "lead", "amount": 2200 },
+    { "item": "graphite", "amount": 1800 },
+    { "item": "silicon", "amount": 2000 },
+    { "item": "titanium", "amount": 1600 },
+    { "item": "thorium", "amount": 1200 },
+    { "item": "phase-fabric", "amount": 700 },
+    { "item": "surge-alloy", "amount": 900 }
+  ],
+  "category": "units",
+  "research": "dark-matter-forge",
+  "hasPower": true,
+  "hasItems": true,
+  "itemCapacity": 60,
+  "consumes": {
+    "power": 600
+  },
+  "plans": [
+    {
+      "unit": "nivagrud",
+      "time": 1800,
+      "requirements": [
+        { "item": "dark-matter", "amount": 200 },
+        { "item": "dark-energy", "amount": 150 },
+        { "item": "singularity", "amount": 5 },
+        { "item": "u-singularity", "amount": 2 },
+        { "item": "surge-alloy", "amount": 400 }
+      ]
+    }
+  ]
+}

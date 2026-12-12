@@ -1,0 +1,48 @@
+{
+  "type": "ItemTurret",
+  "name": "Nuvagrad",
+  "localizedName": "НУВАГРАД",
+  "description": "Тяжёлая артиллерия, стреляющая комками тёмной материи. Снаряды летят по дуге и взрываются огромной волной тьмы.",
+  "health": 3200,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 700 },
+    { "item": "lead", "amount": 600 },
+    { "item": "graphite", "amount": 500 },
+    { "item": "silicon", "amount": 550 },
+    { "item": "titanium", "amount": 450 },
+    { "item": "thorium", "amount": 350 },
+    { "item": "dark-matter", "amount": 100 }
+  ],
+  "category": "turret",
+  "research": "dark-matter-forge",
+  "reload": 160,
+  "range": 380,
+  "shootCone": 5,
+  "inaccuracy": 1,
+  "recoil": 9,
+  "targetAir": false,
+  "targetGround": true,
+  "shootSound": "shoot",
+  "ammoTypes": {
+    "dark-matter": {
+      "type": "ArtilleryBulletType",
+      "sprite": "singularity-mod-dark-matter-bomb",
+      "backSprite": "singularity-mod-dark-matter-bomb",
+      "damage": 900,
+      "splashDamage": 3200,
+      "splashDamageRadius": 130,
+      "speed": 5,
+      "lifetime": 70,
+      "width": 14,
+      "height": 14,
+      "shootEffect": "shootBig",
+      "smokeEffect": "shootBigSmoke",
+      "hitEffect": "hitBulletSmall",
+      "despawnEffect": "shockwave",
+      "trailColor": "2b2b4a",
+      "trailLength": 10,
+      "trailWidth": 4
+    }
+  }
+}

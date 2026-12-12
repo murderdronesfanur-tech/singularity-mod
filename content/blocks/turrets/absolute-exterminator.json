@@ -1,0 +1,67 @@
+{
+  "type": "ItemTurret",
+  "name": "Absolute Exterminator",
+  "localizedName": "АБСОЛЮТНЫЙ РЕШАТЕЛЬ",
+  "description": "Стреляет сгустком сингулярности — чёрной дырой, которая при попадании взрывается на взрывоопасные осколки.",
+  "health": 4200,
+  "size": 4,
+  "requirements": [
+    { "item": "copper", "amount": 900 },
+    { "item": "lead", "amount": 800 },
+    { "item": "graphite", "amount": 600 },
+    { "item": "silicon", "amount": 700 },
+    { "item": "titanium", "amount": 600 },
+    { "item": "thorium", "amount": 400 },
+    { "item": "phase-fabric", "amount": 250 },
+    { "item": "surge-alloy", "amount": 350 }
+  ],
+  "category": "turret",
+  "research": "singulitive-reactor",
+  "reload": 240,
+  "range": 320,
+  "shootCone": 8,
+  "inaccuracy": 2,
+  "recoil": 7,
+  "coolantMultiplier": 1.2,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shoot",
+  "ammoTypes": {
+    "singularity": {
+      "type": "BasicBulletType",
+      "sprite": "singularity-mod-singularity-bullet",
+      "backSprite": "singularity-mod-singularity",
+      "damage": 9000,
+      "speed": 3.5,
+      "lifetime": 90,
+      "splashDamage": 6000,
+      "splashDamageRadius": 130,
+      "shootEffect": "shootBig",
+      "smokeEffect": "shootBigSmoke",
+      "hitEffect": "hitLancer",
+      "despawnEffect": "shockwave",
+      "drawSize": 64,
+      "width": 22,
+      "height": 22,
+      "fragBullets": 24,
+      "fragBullet": {
+        "type": "BasicBulletType",
+        "damage": 500,
+        "speed": 4,
+        "lifetime": 60,
+        "splashDamage": 300,
+        "splashDamageRadius": 42,
+        "width": 7,
+        "height": 8,
+        "frontColor": "ffb2b2",
+        "backColor": "ffd9d9"
+      },
+      "fragVelocityMin": 1,
+      "fragVelocityMax": 3,
+      "fragLifeMin": 30,
+      "fragLifeMax": 60,
+      "fragRandomSpread": 15
+    }
+  }
+
+}

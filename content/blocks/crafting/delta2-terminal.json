@@ -1,0 +1,37 @@
+{
+  "type": "GenericCrafter",
+  "name": "Delta2 Report Terminal",
+  "localizedName": "Терминал отчётов «Дельта-2»",
+  "description": "Собирает расшифрованные записи в полные отчёты корпорации. Отчёты нужны для производства межвселенского крейсера.\n\nСлужебный бланк Д-2:\n«Каждый отчёт, покидающий терминал, проходит проверку на утечку. Даже если проверяющий — сам автор»." ,
+  "health": 1200,
+  "size": 2,
+  "requirements": [
+    { "item": "copper", "amount": 180 },
+    { "item": "lead", "amount": 150 },
+    { "item": "graphite", "amount": 110 },
+    { "item": "silicon", "amount": 140 },
+    { "item": "titanium", "amount": 100 }
+  ],
+  "category": "crafting",
+  "research": "delta2-decryptor",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 75,
+  "consumes": {
+    "power": 220,
+    "items": {
+      "items": [
+        { "item": "delta2-records", "amount": 3 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "delta2-reports", "amount": 1 }
+  ],
+  "itemCapacity": 15,
+  "craftEffect": "shockwave",
+  "updateEffect": "smokePuff",
+  "updateEffectChance": 0.05,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 10, "sine": true } ]
+}

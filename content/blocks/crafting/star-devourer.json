@@ -1,0 +1,41 @@
+{
+  "type": "GenericCrafter",
+  "name": "Star Devourer",
+  "localizedName": "Пожиратель звёзд",
+  "description": "Огромная машина-гурман: поедает материю и энергию, а из пасти выплёвывает раскалённые мини-звёзды. Ужин подаётся холодным.",
+  "health": 4800,
+  "size": 5,
+  "requirements": [
+    { "item": "copper", "amount": 800 },
+    { "item": "lead", "amount": 700 },
+    { "item": "graphite", "amount": 600 },
+    { "item": "silicon", "amount": 650 },
+    { "item": "titanium", "amount": 550 },
+    { "item": "thorium", "amount": 400 },
+    { "item": "phase-fabric", "amount": 250 },
+    { "item": "surge-alloy", "amount": 300 }
+  ],
+  "category": "crafting",
+  "research": "singulitive-reactor",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 300,
+  "consumes": {
+    "power": 900,
+    "items": {
+      "items": [
+        { "item": "materia", "amount": 6 },
+        { "item": "silicon", "amount": 3 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "star", "amount": 1 }
+  ],
+  "itemCapacity": 40,
+  "craftEffect": "shockwave",
+  "updateEffect": "shockwave",
+  "updateEffectChance": 0.02,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

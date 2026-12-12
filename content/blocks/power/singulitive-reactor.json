@@ -1,0 +1,35 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "Singulitive Reactor",
+  "localizedName": "Сингулятивный реактор",
+  "description": "Извлекает энергию из сингулярности. Генерирует 90 000 единиц энергии в секунду, пока в него подают сингулярности.",
+  "health": 4800,
+  "size": 5,
+  "requirements": [
+    { "item": "copper", "amount": 800 },
+    { "item": "lead", "amount": 700 },
+    { "item": "graphite", "amount": 500 },
+    { "item": "silicon", "amount": 600 },
+    { "item": "titanium", "amount": 500 },
+    { "item": "thorium", "amount": 300 },
+    { "item": "phase-fabric", "amount": 200 },
+    { "item": "surge-alloy", "amount": 250 }
+  ],
+  "category": "power",
+  "research": "matter-compressor",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "powerProduction": 90000,
+  "itemDuration": 300,
+  "consumes": {
+    "items": {
+      "items": [
+        { "item": "singularity", "amount": 1 }
+      ]
+    }
+  },
+  "itemCapacity": 10
+,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

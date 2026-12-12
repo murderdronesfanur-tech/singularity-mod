@@ -1,0 +1,33 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "Delta2 Photon Reactor",
+  "localizedName": "Фотонный реактор «Дельта-2»",
+  "description": "Сжигает фотонный поток в управляемой реакции. Вырабатывает 12 000 энергии в секунду, требуя стабильную подачу фотонов.",
+  "health": 3000,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 500 },
+    { "item": "lead", "amount": 420 },
+    { "item": "graphite", "amount": 320 },
+    { "item": "silicon", "amount": 400 },
+    { "item": "titanium", "amount": 300 },
+    { "item": "phase-fabric", "amount": 140 },
+    { "item": "surge-alloy", "amount": 180 }
+  ],
+  "category": "power",
+  "research": "delta2-photon-generator",
+  "hasPower": true,
+  "hasItems": false,
+  "hasLiquids": true,
+  "liquidCapacity": 60,
+  "powerProduction": 12000,
+  "itemDuration": 60,
+  "consumes": {
+    "liquids": {
+      "liquids": [
+        { "liquid": "photon-stream", "amount": 0.6 }
+      ]
+    }
+  },
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

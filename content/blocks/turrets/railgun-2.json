@@ -1,0 +1,47 @@
+{
+  "type": "ItemTurret",
+  "name": "Railgun II",
+  "localizedName": "Рельсотрон II",
+  "description": "Улучшенная рельсовая пушка. Разгоняет U-сингулярность до невероятных скоростей — снаряд пробивает всё и взрывается сверхновой.",
+  "health": 8000,
+  "size": 5,
+  "requirements": [
+    { "item": "copper", "amount": 1500 },
+    { "item": "lead", "amount": 1300 },
+    { "item": "graphite", "amount": 1100 },
+    { "item": "silicon", "amount": 1200 },
+    { "item": "titanium", "amount": 1000 },
+    { "item": "thorium", "amount": 800 },
+    { "item": "phase-fabric", "amount": 500 },
+    { "item": "surge-alloy", "amount": 650 }
+  ],
+  "category": "turret",
+  "research": "black-hole-generator",
+  "reload": 400,
+  "range": 520,
+  "shootCone": 4,
+  "inaccuracy": 0,
+  "recoil": 16,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shoot",
+  "ammoTypes": {
+    "u-singularity": {
+      "type": "BasicBulletType",
+      "sprite": "singularity-mod-u-singularity-bullet",
+      "backSprite": "singularity-mod-u-singularity",
+      "damage": 15000,
+      "speed": 7,
+      "lifetime": 90,
+      "splashDamage": 9000,
+      "splashDamageRadius": 140,
+"shootEffect": "shootBig",
+      "smokeEffect": "railTrail",
+      "hitEffect": "hitLancer",
+      "despawnEffect": "shockwave",
+      "trailColor": "ff7b00",
+      "trailLength": 14,
+      "trailWidth": 5
+    }
+  }
+}

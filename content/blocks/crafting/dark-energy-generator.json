@@ -1,0 +1,39 @@
+{
+  "type": "GenericCrafter",
+  "name": "Dark Energy Generator",
+  "localizedName": "Генератор тёмной энергии",
+  "description": "Извлекает тёмную энергию из тёмной материи. Концентрированный заряд пустоты, пригодный для турели «Новая эра».",
+  "health": 2000,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 400 },
+    { "item": "lead", "amount": 350 },
+    { "item": "graphite", "amount": 300 },
+    { "item": "silicon", "amount": 320 },
+    { "item": "titanium", "amount": 260 },
+    { "item": "thorium", "amount": 200 },
+    { "item": "dark-matter", "amount": 80 }
+  ],
+  "category": "crafting",
+  "research": "dark-matter-splitter",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 200,
+  "consumes": {
+    "power": 1200,
+    "items": {
+      "items": [
+        { "item": "dark-matter", "amount": 2 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "dark-energy", "amount": 1 }
+  ],
+  "itemCapacity": 30,
+  "craftEffect": "shockwave",
+  "updateEffect": "colorSpark",
+  "updateEffectChance": 0.05,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

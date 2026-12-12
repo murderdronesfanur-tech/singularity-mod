@@ -1,0 +1,11 @@
+{
+  "name": "U Singularity",
+  "localizedName": "U-Сингулярность",
+  "description": "Ультра-сингулярность, рождённая из коллапса раскалённой звезды. Гораздо мощнее обычной сингулярности. Боеприпас турели «Рельсотрон II».",
+  "color": "ff7b00",
+  "cost": 18,
+  "hardness": 0,
+  "explosiveness": 0.6,
+  "flammability": 0,
+  "radioactivity": 0.4
+}

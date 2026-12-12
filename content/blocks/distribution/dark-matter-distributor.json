@@ -1,0 +1,16 @@
+{
+  "type": "Router",
+  "name": "Dark Matter Distributor",
+  "localizedName": "Перекрёсток антиматерии",
+  "description": "Антиматериевый перекрёсток. Разводит потоки предметов сразу по нескольким направлениям без потерь.",
+  "health": 260,
+  "size": 1,
+  "requirements": [
+    { "item": "antimateria", "amount": 2 },
+    { "item": "titanium", "amount": 2 }
+  ],
+  "category": "distribution",
+  "research": "dark-matter-router",
+  "speed": 0.08,
+  "itemCapacity": 10
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Dark Matter",
+  "localizedName": "Тёмная материя",
+  "description": "Загадочная субстанция из глубин вселенной. Основа для силовых полей, оружия и расщепления в любые ресурсы.",
+  "color": "2b2b4a",
+  "cost": 10,
+  "hardness": 0,
+  "explosiveness": 0.1,
+  "flammability": 0,
+  "radioactivity": 0.3
+}

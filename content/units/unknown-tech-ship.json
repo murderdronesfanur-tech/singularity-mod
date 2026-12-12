@@ -1,0 +1,144 @@
+{
+  "type": "flying",
+  "name": "Unknown Tech Ship",
+  "localizedName": "Корабль неизвестных технологий",
+  "description": "Аномальный военный корабль неизвестного происхождения. Два длинных корпуса-крыла, соединённых кормой, и россыпь турелей по краям. Невероятно живуч и нашпигован технологиями, которых не должно существовать.",
+  "health": 185000,
+  "armor": 60,
+  "speed": 1.1,
+  "hitSize": 200,
+  
+  "flying": true,
+  "targetAir": true,
+  "targetGround": true,
+  "engineSize": 9,
+  "engineOffset": 32,
+  "itemCapacity": 800,
+  "weapons": [
+    {
+      "name": "tech-railgun",
+      "rotate": true,
+      "reload": 90,
+      "shootCone": 5,
+      "bullet": {
+        "type": "BasicBulletType",
+        "sprite": "singularity-mod-railgun-bolt",
+        "backSprite": "singularity-mod-railgun-bolt",
+        "damage": 5200,
+        "speed": 7.5,
+        
+  "lifetime": 80,
+        "width": 16,
+        "height": 24,
+        "hitEffect": "hitLancer",
+        "shootEffect": "shootBig",
+        "trailColor": "8f5eff",
+        "trailLength": 10,
+        "trailWidth": 5
+      }
+    },
+    {
+      "name": "tech-artillery",
+      "rotate": true,
+      "reload": 200,
+      "shootCone": 3,
+      "inaccuracy": 1,
+      "bullet": {
+        "type": "ArtilleryBulletType",
+        "sprite": "singularity-mod-dark-matter-bomb",
+        "backSprite": "singularity-mod-dark-matter-bomb",
+        "damage": 3500,
+        "splashDamage": 13000,
+        "splashDamageRadius": 170,
+        "speed": 5,
+        
+  "lifetime": 80,
+        "width": 15,
+        "height": 15,
+        "shootEffect": "shootBig",
+        "smokeEffect": "shootBigSmoke",
+        "hitEffect": "hitLancer",
+        "despawnEffect": "shockwave",
+        "trailColor": "2b2b4a",
+        "trailLength": 9,
+        "trailWidth": 5
+      }
+    },
+    {
+      "name": "tech-swarm-left",
+      "rotate": true,
+      "reload": 3,
+      "shootCone": 30,
+      "inaccuracy": 6,
+      "bullet": {
+        "type": "BasicBulletType",
+        "sprite": "singularity-mod-crawler-bullet",
+        "backSprite": "singularity-mod-crawler-bullet",
+        "damage": 120,
+        "speed": 11,
+        
+  "lifetime": 34,
+        "width": 4,
+        "height": 4,
+        "hitEffect": "hitBulletSmall",
+        "shootEffect": "shootSmall"
+      }
+    },
+    {
+      "name": "tech-swarm-right",
+      "rotate": true,
+      "reload": 3,
+      "shootCone": 30,
+      "inaccuracy": 6,
+      "bullet": {
+        "type": "BasicBulletType",
+        "sprite": "singularity-mod-crawler-bullet",
+        "backSprite": "singularity-mod-crawler-bullet",
+        "damage": 120,
+        "speed": 11,
+        
+  "lifetime": 34,
+        "width": 4,
+        "height": 4,
+        "hitEffect": "hitBulletSmall",
+        "shootEffect": "shootSmall"
+      }
+    },
+    {
+      "name": "tech-energy-lance",
+      "rotate": true,
+      "reload": 50,
+      "shootCone": 10,
+      "bullet": {
+        "type": "LaserBulletType",
+        "damage": 1600,
+        "length": 360,
+        "width": 20,
+        "lifetime": 30,
+        "hitEffect": "hitLancer",
+        "shootEffect": "shootBigSmoke"
+      }
+    },
+    {
+      "name": "tech-aa",
+      "rotate": true,
+      "reload": 18,
+      "shootCone": 35,
+      "inaccuracy": 4,
+      "bullet": {
+        "type": "FlakBulletType",
+        "sprite": "singularity-mod-crawler-flak",
+        "backSprite": "singularity-mod-crawler-flak",
+        "damage": 300,
+        "speed": 5.5,
+        
+  "lifetime": 60,
+        "splashDamage": 180,
+        "splashDamageRadius": 50,
+        "width": 5,
+        "height": 5,
+        "hitEffect": "flakExplosion"
+      }
+    }
+  ]
+}

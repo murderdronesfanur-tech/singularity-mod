@@ -1,0 +1,48 @@
+{
+  "type": "ItemTurret",
+  "name": "Supernova",
+  "localizedName": "СВЕРХНОВАЯ",
+  "description": "Огромная пусковая установка. Заряжает и запускает ракеты с мини-звёздами — их взрыв не уступает ядерному. Ужин подаётся холодным.",
+  "health": 9000,
+  "size": 7,
+  "requirements": [
+    { "item": "copper", "amount": 2500 },
+    { "item": "lead", "amount": 2200 },
+    { "item": "graphite", "amount": 1800 },
+    { "item": "silicon", "amount": 2000 },
+    { "item": "titanium", "amount": 1600 },
+    { "item": "thorium", "amount": 1200 },
+    { "item": "phase-fabric", "amount": 700 },
+    { "item": "surge-alloy", "amount": 900 }
+  ],
+  "category": "turret",
+  "research": "star-devourer",
+  "reload": 260,
+  "range": 480,
+  "shootCone": 6,
+  "inaccuracy": 0,
+  "recoil": 14,
+  "shootSound": "shoot",
+  "targetAir": true,
+  "targetGround": true,
+  "ammoTypes": {
+    "star": {
+      "type": "MissileBulletType",
+      "sprite": "singularity-mod-supernova-rocket",
+      "backSprite": "singularity-mod-supernova-rocket",
+      "damage": 900,
+      "splashDamage": 5200,
+      "splashDamageRadius": 180,
+      "speed": 5,
+      "lifetime": 100,
+      "width": 18,
+      "height": 18,
+"hitEffect": "shockwave",
+      "despawnEffect": "shockwave",
+      "smokeEffect": "shootBigSmoke",
+      "shootEffect": "shootBig",
+      "trailColor": "ffdd55",
+      "trailWidth": 4
+    }
+  }
+}

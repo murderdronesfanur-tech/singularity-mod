@@ -1,0 +1,39 @@
+{
+  "type": "UnitFactory",
+  "name": "Interversal Crawler Factory",
+  "localizedName": "Фабрика МЕЖВСЕЛЕННСКОГО ПОЛЗУНА",
+  "description": "Собирает межвселеннского ползуна из сингулярностей, антиматерии и прочих экзотических ресурсов.",
+  "health": 4200,
+  "size": 5,
+  "requirements": [
+    { "item": "copper", "amount": 1200 },
+    { "item": "lead", "amount": 1000 },
+    { "item": "graphite", "amount": 800 },
+    { "item": "silicon", "amount": 900 },
+    { "item": "titanium", "amount": 800 },
+    { "item": "thorium", "amount": 600 },
+    { "item": "phase-fabric", "amount": 400 },
+    { "item": "surge-alloy", "amount": 500 }
+  ],
+  "category": "units",
+  "research": "carwasher-factory",
+  "hasPower": true,
+  "hasItems": true,
+  "itemCapacity": 120,
+  "consumes": {
+    "power": 850
+  },
+  "plans": [
+    {
+      "unit": "interversal-crawler",
+      "time": 2400,
+      "requirements": [
+        { "item": "singularity", "amount": 4 },
+        { "item": "antimateria", "amount": 6 },
+        { "item": "materia", "amount": 20 },
+        { "item": "surge-alloy", "amount": 350 },
+        { "item": "phase-fabric", "amount": 200 }
+      ]
+    }
+  ]
+}

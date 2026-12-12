@@ -1,0 +1,49 @@
+{
+  "type": "UnitFactory",
+  "name": "Delta2 Interversal Cruiser Factory",
+  "localizedName": "Верфь межвселенского крейсера «Дельта-2»",
+  "description": "Строит флагман корпорации «Дельта-2». Требует расшифрованные отчёты, фотонный поток и самые экзотические материалы мода.",
+  "health": 12000,
+  "size": 7,
+  "requirements": [
+    { "item": "copper", "amount": 7000 },
+    { "item": "lead", "amount": 6000 },
+    { "item": "graphite", "amount": 5000 },
+    { "item": "silicon", "amount": 6000 },
+    { "item": "titanium", "amount": 4500 },
+    { "item": "thorium", "amount": 3500 },
+    { "item": "phase-fabric", "amount": 1800 },
+    { "item": "surge-alloy", "amount": 2400 }
+  ],
+  "category": "units",
+  "research": "colossus-factory",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "liquidCapacity": 200,
+  "itemCapacity": 150,
+  "consumes": {
+    "power": 3000,
+    "liquids": {
+      "liquids": [
+        { "liquid": "photon-stream", "amount": 0.5 }
+      ]
+    }
+  },
+  "plans": [
+    {
+      "unit": "delta2-interversal-cruiser",
+      "time": 7200,
+      "requirements": [
+        { "item": "delta2-reports", "amount": 3 },
+        { "item": "delta2-records", "amount": 5 },
+        { "item": "dark-matter", "amount": 400 },
+        { "item": "dark-energy", "amount": 350 },
+        { "item": "u-singularity", "amount": 8 },
+        { "item": "singularity", "amount": 10 },
+        { "item": "surge-alloy", "amount": 900 },
+        { "item": "phase-fabric", "amount": 600 }
+      ]
+    }
+  ]
+}

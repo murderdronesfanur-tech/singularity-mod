@@ -1,0 +1,42 @@
+{
+  "type": "GenericCrafter",
+  "name": "Delta2 Photon Stream Generator",
+  "localizedName": "Генератор фотонного потока «Дельта-2»",
+  "description": "Извлекает сверхнасыщенный фотонный поток из чистого кремния. Основа фотонной энергетики корпорации «Дельта-2».",
+  "health": 2600,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 420 },
+    { "item": "lead", "amount": 380 },
+    { "item": "graphite", "amount": 300 },
+    { "item": "silicon", "amount": 350 },
+    { "item": "titanium", "amount": 260 },
+    { "item": "phase-fabric", "amount": 120 }
+  ],
+  "category": "crafting",
+  "research": "delta2-terminal",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "liquidCapacity": 80,
+  "craftTime": 60,
+  "consumes": {
+    "power": 600,
+    "items": {
+      "items": [
+        { "item": "silicon", "amount": 4 }
+      ]
+    },
+    "liquids": {
+      "liquids": [
+        { "liquid": "water", "amount": 0.3 }
+      ]
+    }
+  },
+  "outputLiquid": { "liquid": "photon-stream", "amount": 6 },
+  "itemCapacity": 20,
+  "craftEffect": "shockwave",
+  "updateEffect": "smokePuff",
+  "updateEffectChance": 0.05,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

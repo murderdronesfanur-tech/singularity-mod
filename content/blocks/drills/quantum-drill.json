@@ -1,0 +1,36 @@
+{
+  "type": "Drill",
+  "name": "Quantum Drill",
+  "localizedName": "Квантовый бур",
+  "description": "Квантовая буровая установка. Как воздушная буровая установка, бурит все руды планеты, но заметно быстрее: струя квантовой жидкости размягчает породу. Потребляет квантовую жидкость. Очень высокая скорость добычи.",
+  "health": 2000,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 300 },
+    { "item": "lead", "amount": 250 },
+    { "item": "graphite", "amount": 180 },
+    { "item": "silicon", "amount": 200 },
+    { "item": "titanium", "amount": 150 }
+  ],
+  "category": "production",
+  "research": "quantum-splitter",
+  "hasPower": false,
+  "hasLiquids": true,
+  "liquidCapacity": 60,
+  "itemCapacity": 30,
+  "tier": 4,
+  "drillTime": 30,
+  "liquidBoostIntensity": 2.5,
+  "warmupSpeed": 0.05,
+  "rotateSpeed": 3,
+  "drawMineItem": true,
+  "drawRim": true,
+  "consumes": {
+    "liquid": {
+      "liquid": "quantum-fluid",
+      "amount": 0.1
+    }
+  },
+  "updateEffect": "bubble",
+  "updateEffectChance": 0.05
+}

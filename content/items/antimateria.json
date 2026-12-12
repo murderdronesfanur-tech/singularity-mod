@@ -1,0 +1,11 @@
+{
+  "name": "Antimateria",
+  "localizedName": "Антиматерия",
+  "description": "Экзотическое вещество. Чрезвычайно мощное топливо и боеприпас.",
+  "color": "ff00a0",
+  "cost": 12,
+  "hardness": 1,
+  "explosiveness": 0.9,
+  "flammability": 0,
+  "radioactivity": 0.6
+}

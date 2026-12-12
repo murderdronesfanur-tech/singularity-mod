@@ -1,0 +1,24 @@
+{
+  "type": "ShieldWall",
+  "name": "Dark Matter Wall",
+  "localizedName": "Стена из тёмной материи",
+  "description": "Сверхпрочная стена из тёмной материи с силовым полем. Прочность 20000 единиц + мощный энергетический щит. Как у стен-щитов, но сильнее.",
+  "health": 20000,
+  "armor": 42,
+  "size": 1,
+  "requirements": [
+    { "item": "dark-matter", "amount": 6 },
+    { "item": "materia", "amount": 10 },
+    { "item": "surge-alloy", "amount": 2 }
+  ],
+  "category": "defense",
+  "research": "antimateria-wall",
+  "solid": true,
+  "destructible": true,
+  "update": true,
+  "hasItems": false,
+  "shieldHealth": 20000,
+  "regenSpeed": 60,
+  "breakCooldown": 60,
+  "glowColor": "6a3ad0"
+}

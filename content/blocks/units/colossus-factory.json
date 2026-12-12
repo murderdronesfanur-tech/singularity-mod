@@ -1,0 +1,48 @@
+{
+  "type": "UnitFactory",
+  "name": "Colossus Factory",
+  "localizedName": "Фабрика КОЛОССА",
+  "description": "Колоссальный стапель для сборки двухкорпусного крейсера КОЛОСС. Пожирает экзотические ресурсы и время, но результат стоит того.",
+  "health": 12000,
+  "size": 7,
+  "requirements": [
+    { "item": "copper", "amount": 9000 },
+    { "item": "lead", "amount": 8000 },
+    { "item": "graphite", "amount": 6000 },
+    { "item": "silicon", "amount": 7000 },
+    { "item": "titanium", "amount": 5500 },
+    { "item": "thorium", "amount": 4000 },
+    { "item": "phase-fabric", "amount": 2000 },
+    { "item": "surge-alloy", "amount": 2800 }
+  ],
+  "category": "units",
+  "research": "unknown-tech-ship-factory",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "liquidCapacity": 200,
+  "itemCapacity": 150,
+  "consumes": {
+    "power": 2500,
+    "liquids": {
+      "liquids": [
+        { "liquid": "quantum-fluid", "amount": 0.5 }
+      ]
+    }
+  },
+  "plans": [
+    {
+      "unit": "colossus",
+      "time": 6000,
+      "requirements": [
+        { "item": "dark-matter", "amount": 600 },
+        { "item": "dark-energy", "amount": 500 },
+        { "item": "u-singularity", "amount": 12 },
+        { "item": "singularity", "amount": 15 },
+        { "item": "star", "amount": 10 },
+        { "item": "surge-alloy", "amount": 1200 },
+        { "item": "phase-fabric", "amount": 800 }
+      ]
+    }
+  ]
+}

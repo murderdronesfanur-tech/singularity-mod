@@ -1,0 +1,11 @@
+{
+  "name": "Star",
+  "localizedName": "Звезда",
+  "description": "Миниатюрная звезда, выплюнутая из пасти Пожирателя звёзд. Раскалённая, но ужин подаётся холодным.",
+  "color": "ffdd55",
+  "cost": 6,
+  "hardness": 0,
+  "explosiveness": 0.4,
+  "flammability": 0.3,
+  "radioactivity": 0.1
+}

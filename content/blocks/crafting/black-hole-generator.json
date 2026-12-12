@@ -1,0 +1,41 @@
+{
+  "type": "GenericCrafter",
+  "name": "Black Hole Generator",
+  "localizedName": "Генератор чёрных дыр",
+  "description": "Коллапсирует раскалённые звёзды в ультра-сингулярности. Каждая чёрная дыра здесь рождается из звезды — аппетит у машины вселенский, ужин подаётся холодным.",
+  "health": 5600,
+  "size": 5,
+  "requirements": [
+    { "item": "copper", "amount": 900 },
+    { "item": "lead", "amount": 800 },
+    { "item": "graphite", "amount": 700 },
+    { "item": "silicon", "amount": 750 },
+    { "item": "titanium", "amount": 650 },
+    { "item": "thorium", "amount": 500 },
+    { "item": "phase-fabric", "amount": 300 },
+    { "item": "surge-alloy", "amount": 400 }
+  ],
+  "category": "crafting",
+  "research": "star-devourer",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 450,
+  "consumes": {
+    "power": 1400,
+    "items": {
+      "items": [
+        { "item": "star", "amount": 3 },
+        { "item": "materia", "amount": 4 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "u-singularity", "amount": 1 }
+  ],
+  "itemCapacity": 40,
+  "craftEffect": "shockwave",
+  "updateEffect": "shockwave",
+  "updateEffectChance": 0.02,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

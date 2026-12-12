@@ -1,0 +1,11 @@
+{
+  "name": "Dark Energy",
+  "localizedName": "Тёмная энергия",
+  "description": "Концентрированная энергия пустоты. Огромный потенциал — боеприпас турели «Новая эра».",
+  "color": "6a3ad0",
+  "cost": 24,
+  "hardness": 0,
+  "explosiveness": 0.8,
+  "flammability": 0,
+  "radioactivity": 0.6
+}

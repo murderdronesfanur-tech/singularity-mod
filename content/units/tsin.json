@@ -1,0 +1,36 @@
+{
+  "type": "mech",
+  "name": "Tsin",
+  "localizedName": "ЦИН",
+  "description": "Маленький робот-паучок с полностью чёрным корпусом и жёлтой обводкой. Быстрый разведчик и строитель ядра «Сингулярность».",
+  "health": 300,
+  "armor": 8,
+  "speed": 2.2,
+  "hitSize": 17,
+  
+  "mineSpeed": 3,
+  "mineTier": 4,
+  "buildSpeed": 1.5,
+  "drag": 0.2,
+  "targetAir": false,
+  "targetGround": true,
+  "itemCapacity": 40,
+  "weapons": [
+    {
+      "name": "antimateria-dagger",
+      "reload": 25,
+      "bullet": {
+        "type": "BasicBulletType",
+        "sprite": "singularity-mod-tsin-dagger",
+        "backSprite": "singularity-mod-tsin-dagger",
+        "damage": 35,
+        "speed": 5,
+        
+  "lifetime": 30,
+        "width": 4,
+        "height": 4,
+        "hitEffect": "hitBulletSmall"
+      }
+    }
+  ]
+}

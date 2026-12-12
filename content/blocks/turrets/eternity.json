@@ -1,0 +1,38 @@
+{
+  "type": "ItemTurret",
+  "name": "Eternity",
+  "localizedName": "ВЕЧНОСТЬ",
+  "description": "Ультрабыстрый плуёмёт на антиматерии. Поливает врагов раскалённой струёй.",
+  "health": 1600,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 350 },
+    { "item": "lead", "amount": 300 },
+    { "item": "graphite", "amount": 200 },
+    { "item": "silicon", "amount": 250 },
+    { "item": "titanium", "amount": 200 },
+    { "item": "thorium", "amount": 120 }
+  ],
+  "category": "turret",
+  "research": "antimateria-generator",
+  "reload": 4,
+  "range": 170,
+  "shootCone": 30,
+  "inaccuracy": 3,
+  "recoil": 0.5,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shoot",
+  "ammoTypes": {
+    "antimateria": {
+      "type": "LaserBulletType",
+      "damage": 260,
+      "length": 170,
+      "width": 26,
+      "lifetime": 40,
+      "hitEffect": "hitFlameSmall",
+      "shootEffect": "none"
+    }
+  }
+
+}

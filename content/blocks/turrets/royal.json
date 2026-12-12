@@ -1,0 +1,57 @@
+{
+  "type": "ItemTurret",
+  "name": "Royal",
+  "localizedName": "Роял",
+  "description": "Сверхмощный пулемёт. Выплёвывает рой пуль, каждая по 100 урона. Точен на средней дистанции и не даёт целям уйти.",
+  "health": 4200,
+  "size": 3,
+  "requirements": [
+    { "item": "universe-plate", "amount": 120 },
+    { "item": "copper", "amount": 900 },
+    { "item": "lead", "amount": 800 },
+    { "item": "titanium", "amount": 650 },
+    { "item": "silicon", "amount": 500 },
+    { "item": "surge-alloy", "amount": 250 }
+  ],
+  "category": "turret",
+  "research": "railgun",
+  "range": 360,
+  "reload": 4,
+  "inaccuracy": 7,
+  "rotateSpeed": 14,
+  "targetAir": true,
+  "targetGround": true,
+  "shootCone": 6,
+  "shootEffect": "shootSmall",
+  "smokeEffect": "shootSmallSmoke",
+  "ammoTypes": {
+    "universe-plate": {
+      "type": "BasicBulletType",
+      "damage": 100,
+      "speed": 12,
+      "lifetime": 32,
+      "width": 4,
+      "height": 9,
+      "ammoMultiplier": 4,
+      "shootEffect": "shootSmall",
+      "hitEffect": "hitBulletSmall",
+      "trailColor": "ffe24d",
+      "trailLength": 3,
+      "trailWidth": 2
+    },
+    "surge-alloy": {
+      "type": "BasicBulletType",
+      "damage": 100,
+      "speed": 13,
+      "lifetime": 30,
+      "width": 5,
+      "height": 10,
+      "ammoMultiplier": 3,
+      "shootEffect": "shootSmall",
+      "hitEffect": "hitBulletSmall",
+      "trailColor": "ffe24d",
+      "trailLength": 4,
+      "trailWidth": 2
+    }
+  }
+}

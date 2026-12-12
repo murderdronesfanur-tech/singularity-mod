@@ -1,0 +1,16 @@
+{
+  "type": "Router",
+  "name": "Dark Matter Router",
+  "localizedName": "Маршрутизатор антиматерии",
+  "description": "Антиматериевый маршрутизатор. Раздаёт предметы поровну по всем четырём направлениям.",
+  "health": 220,
+  "size": 1,
+  "requirements": [
+    { "item": "antimateria", "amount": 2 },
+    { "item": "titanium", "amount": 1 }
+  ],
+  "category": "distribution",
+  "research": "antimateria-conveyor",
+  "speed": 0.12,
+  "itemCapacity": 1
+}

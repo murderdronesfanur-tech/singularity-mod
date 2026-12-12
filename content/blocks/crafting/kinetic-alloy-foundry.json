@@ -1,0 +1,40 @@
+{
+  "type": "GenericCrafter",
+  "name": "Kinetic Alloy Foundry",
+  "localizedName": "Создатель кинетического сплава",
+  "description": "Сплавляет материю, кремний и затвердевшую квантовую жидкость в кинетический сплав (surge alloy) и фазовую ткань (ванильную).",
+  "health": 2000,
+  "size": 4,
+  "requirements": [
+    { "item": "copper", "amount": 400 },
+    { "item": "lead", "amount": 350 },
+    { "item": "graphite", "amount": 300 },
+    { "item": "silicon", "amount": 350 },
+    { "item": "titanium", "amount": 300 },
+    { "item": "thorium", "amount": 200 }
+  ],
+  "category": "crafting",
+  "research": "quantum-mixer",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 180,
+  "consumes": {
+    "power": 500,
+    "items": {
+      "items": [
+        { "item": "materia", "amount": 4 },
+        { "item": "silicon", "amount": 3 },
+        { "item": "solid-quantum-fluid", "amount": 2 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "phase-fabric", "amount": 1 },
+    { "item": "surge-alloy", "amount": 1 }
+  ],
+  "itemCapacity": 40,
+  "craftEffect": "shockwave",
+  "updateEffect": "shockwave",
+  "updateEffectChance": 0.03
+}

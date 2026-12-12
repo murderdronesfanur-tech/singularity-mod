@@ -1,0 +1,42 @@
+{
+  "type": "GenericCrafter",
+  "name": "Quantum Mixer",
+  "localizedName": "Квантовый мешатель",
+  "description": "Смешивает титан с квантовой жидкостью, затвердевая её в кристаллы.",
+  "health": 900,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 150 },
+    { "item": "lead", "amount": 120 },
+    { "item": "graphite", "amount": 100 },
+    { "item": "silicon", "amount": 110 },
+    { "item": "titanium", "amount": 90 }
+  ],
+  "category": "crafting",
+  "research": "quantum-splitter",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "craftTime": 90,
+  "consumes": {
+    "power": 240,
+    "items": {
+      "items": [
+        { "item": "titanium", "amount": 1 }
+      ]
+    },
+    "liquids": {
+      "liquids": [
+        { "liquid": "quantum-fluid", "amount": 0.2 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "solid-quantum-fluid", "amount": 1 }
+  ],
+  "itemCapacity": 20,
+  "liquidCapacity": 30,
+  "craftEffect": "bubble",
+  "updateEffect": "bubble",
+  "updateEffectChance": 0.05
+}

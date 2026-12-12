@@ -1,0 +1,11 @@
+{
+  "name": "Singularity",
+  "localizedName": "Сингулярность",
+  "description": "Сверхплотное ядро. Топливо реактора, боеприпас турели и материал для юнитов.",
+  "color": "6a2cff",
+  "cost": 8,
+  "hardness": 1,
+  "explosiveness": 0.05,
+  "flammability": 0,
+  "radioactivity": 0.2
+}

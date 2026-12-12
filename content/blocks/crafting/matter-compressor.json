@@ -1,0 +1,40 @@
+{
+  "type": "GenericCrafter",
+  "name": "Matter Compressor",
+  "localizedName": "Сжиматель материи",
+  "description": "Сжимает материю в сверхплотную сингулярность.",
+  "health": 1280,
+  "size": 4,
+  "requirements": [
+    { "item": "copper", "amount": 300 },
+    { "item": "lead", "amount": 250 },
+    { "item": "graphite", "amount": 200 },
+    { "item": "silicon", "amount": 180 },
+    { "item": "titanium", "amount": 150 },
+    { "item": "thorium", "amount": 100 },
+    { "item": "phase-fabric", "amount": 80 }
+  ],
+  "category": "crafting",
+  "research": "materia-generator",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 600,
+  "consumes": {
+    "power": 600,
+    "items": {
+      "items": [
+        { "item": "materia", "amount": 5 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "singularity", "amount": 1 }
+  ],
+  "itemCapacity": 20,
+  "craftEffect": "shockwave",
+  "updateEffect": "shockwave",
+  "updateEffectChance": 0.02
+,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

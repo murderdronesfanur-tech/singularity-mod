@@ -1,0 +1,16 @@
+{
+  "type": "Conveyor",
+  "name": "Antimateria Conveyor",
+  "localizedName": "Конвейер из антиматерии",
+  "description": "Сверхскоростной конвейер, сделанный из антиматерии. Переносит предметы с огромной скоростью.",
+  "health": 160,
+  "requirements": [
+    { "item": "antimateria", "amount": 2 },
+    { "item": "titanium", "amount": 1 }
+  ],
+  "category": "distribution",
+  "research": "carwasher-factory",
+  "speed": 0.2,
+  "displayedSpeed": 20,
+  "itemCapacity": 1
+}

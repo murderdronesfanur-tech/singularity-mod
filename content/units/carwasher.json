@@ -1,0 +1,30 @@
+{
+  "type": "flying",
+  "name": "Carwasher",
+  "localizedName": "КАРВОШЕР",
+  "description": "Огромная чёрная дыра с гиперлазером. Пожирает всё на своём пути.",
+  "health": 35000,
+  "speed": 2.2,
+  
+  "hitSize": 40,
+  "targetAir": true,
+  "targetGround": true,
+  "engineSize": 3,
+  "engineOffset": 14,
+  "itemCapacity": 200,
+  "weapons": [
+    {
+      "name": "hyper-laser",
+      "rotate": true,
+      "reload": 40,
+      "shootCone": 10,
+      "bullet": {
+        "type": "LaserBulletType",
+        "damage": 1400,
+        "length": 340,
+        "width": 22,
+        "lifetime": 45
+      }
+    }
+  ]
+}

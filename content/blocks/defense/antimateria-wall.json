@@ -1,0 +1,23 @@
+{
+  "type": "ShieldWall",
+  "name": "Antimateria Wall",
+  "localizedName": "Стена из антиматерии",
+  "description": "Сверхпрочная стена из экзотической материи. Обладает прочностью 6000 и энергетическим щитом на 3000 единиц здоровья.",
+  "health": 6000,
+  "armor": 20,
+  "size": 1,
+  "requirements": [
+    { "item": "antimateria", "amount": 4 },
+    { "item": "materia", "amount": 8 }
+  ],
+  "category": "defense",
+  "research": "surge-wall",
+  "solid": true,
+  "destructible": true,
+  "update": true,
+  "hasItems": false,
+  "shieldHealth": 3000,
+  "regenSpeed": 20,
+  "breakCooldown": 120,
+  "glowColor": "ff00a0"
+}

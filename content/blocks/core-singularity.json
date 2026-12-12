@@ -1,0 +1,23 @@
+{
+  "type": "CoreBlock",
+  "name": "Singularity Core",
+  "localizedName": "Ядро Сингулярность",
+  "description": "Чёрная дыра в центре базы. Огромный запас предметов и энергии. Внутри живёт маленький робот-паучок ЦИН.",
+  "health": 24000,
+  "size": 5,
+  "requirements": [
+    { "item": "copper", "amount": 2000 },
+    { "item": "lead", "amount": 1500 },
+    { "item": "graphite", "amount": 1200 },
+    { "item": "silicon", "amount": 1000 },
+    { "item": "titanium", "amount": 800 },
+    { "item": "thorium", "amount": 500 }
+  ],
+  "category": "effect",
+  "research": "core-shard",
+  "itemCapacity": 8000,
+  "unitCapModifier": 20,
+  "thrusterLength": 60,
+  "alwaysUnlocked": true,
+  "hasItems": true
+}

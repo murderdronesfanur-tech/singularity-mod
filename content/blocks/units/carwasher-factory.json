@@ -1,0 +1,37 @@
+{
+  "type": "UnitFactory",
+  "name": "Carwasher Factory",
+  "localizedName": "Фабрика КАРВОШЕРА",
+  "description": "Собирает юнита КАРВОШЕР из сингулярностей и прочих ресурсов.",
+  "health": 3200,
+  "size": 4,
+  "requirements": [
+    { "item": "copper", "amount": 700 },
+    { "item": "lead", "amount": 600 },
+    { "item": "graphite", "amount": 500 },
+    { "item": "silicon", "amount": 550 },
+    { "item": "titanium", "amount": 500 },
+    { "item": "thorium", "amount": 350 },
+    { "item": "phase-fabric", "amount": 250 },
+    { "item": "surge-alloy", "amount": 300 }
+  ],
+  "category": "units",
+  "research": "absolute-exterminator",
+  "hasPower": true,
+  "hasItems": true,
+  "itemCapacity": 60,
+  "consumes": {
+    "power": 300
+  },
+  "plans": [
+    {
+      "unit": "carwasher",
+      "time": 1200,
+      "requirements": [
+        { "item": "singularity", "amount": 3 },
+        { "item": "materia", "amount": 10 },
+        { "item": "surge-alloy", "amount": 200 }
+      ]
+    }
+  ]
+}

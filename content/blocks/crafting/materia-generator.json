@@ -1,0 +1,40 @@
+{
+  "type": "GenericCrafter",
+  "name": "Materia Generator",
+  "localizedName": "Материевый генератор",
+  "description": "Переплавляет базовые ресурсы (медь, свинец, титан) в универсальную материю.",
+  "health": 640,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 120 },
+    { "item": "lead", "amount": 100 },
+    { "item": "graphite", "amount": 60 },
+    { "item": "silicon", "amount": 80 },
+    { "item": "titanium", "amount": 70 }
+  ],
+  "category": "crafting",
+  "research": "silicon-smelter",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 30,
+  "consumes": {
+    "power": 90,
+    "items": {
+      "items": [
+        { "item": "copper", "amount": 1 },
+        { "item": "lead", "amount": 1 },
+        { "item": "titanium", "amount": 1 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "materia", "amount": 4 }
+  ],
+  "itemCapacity": 30,
+  "craftEffect": "smeltsmoke",
+  "updateEffect": "smeltsmoke",
+  "updateEffectChance": 0.04
+,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

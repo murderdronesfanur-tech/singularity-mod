@@ -1,0 +1,45 @@
+{
+  "type": "ItemTurret",
+  "name": "Railgun",
+  "localizedName": "Рельсотрон",
+  "description": "Гигантская рельсовая пушка. Заряжается очень долго, но бьёт толстым фиолетовым лучом невероятной мощи.",
+  "health": 3600,
+  "size": 4,
+  "requirements": [
+    { "item": "copper", "amount": 600 },
+    { "item": "lead", "amount": 500 },
+    { "item": "graphite", "amount": 400 },
+    { "item": "silicon", "amount": 450 },
+    { "item": "titanium", "amount": 400 },
+    { "item": "thorium", "amount": 300 },
+    { "item": "phase-fabric", "amount": 200 }
+  ],
+  "category": "turret",
+  "research": "quantum-mixer",
+  "reload": 600,
+  "range": 400,
+  "shootCone": 4,
+  "inaccuracy": 0,
+  "recoil": 12,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shoot",
+  "ammoTypes": {
+    "solid-quantum-fluid": {
+      "type": "BasicBulletType",
+      "sprite": "singularity-mod-railgun-bolt",
+      "backSprite": "singularity-mod-railgun-bolt",
+      "damage": 6000,
+      "speed": 6,
+      "lifetime": 70,
+      "splashDamage": 3000,
+      "splashDamageRadius": 90,
+"shootEffect": "shootBig",
+      "smokeEffect": "railTrail",
+      "hitEffect": "railHit",
+      "despawnEffect": "shockwave",
+      "trailColor": "8f5eff",
+      "trailWidth": 5
+    }
+  }
+}

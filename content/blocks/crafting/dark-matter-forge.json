@@ -1,0 +1,40 @@
+{
+  "type": "GenericCrafter",
+  "name": "Dark Matter Forge",
+  "localizedName": "Завод чёрной материи",
+  "description": "Синтезирует загадочную тёмную материю из антиматерии и чистой материи. Основа всей тёмной ветки технологий.",
+  "health": 2400,
+  "size": 4,
+  "requirements": [
+    { "item": "copper", "amount": 500 },
+    { "item": "lead", "amount": 450 },
+    { "item": "graphite", "amount": 400 },
+    { "item": "silicon", "amount": 420 },
+    { "item": "titanium", "amount": 380 },
+    { "item": "thorium", "amount": 280 },
+    { "item": "surge-alloy", "amount": 250 }
+  ],
+  "category": "crafting",
+  "research": "antimateria-generator",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 240,
+  "consumes": {
+    "power": 700,
+    "items": {
+      "items": [
+        { "item": "antimateria", "amount": 2 },
+        { "item": "materia", "amount": 3 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "dark-matter", "amount": 1 }
+  ],
+  "itemCapacity": 30,
+  "craftEffect": "shockwave",
+  "updateEffect": "smokePuff",
+  "updateEffectChance": 0.04,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

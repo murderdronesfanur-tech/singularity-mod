@@ -1,0 +1,11 @@
+{
+  "name": "Solid Quantum Fluid",
+  "localizedName": "Затвердевшая квантовая жидкость",
+  "description": "Квантовая жидкость, застывшая в кристаллическое состояние. Топливо, боеприпас и промышленный компонент.",
+  "color": "00c8ff",
+  "cost": 4,
+  "hardness": 2,
+  "explosiveness": 0.1,
+  "flammability": 0,
+  "radioactivity": 0.1
+}

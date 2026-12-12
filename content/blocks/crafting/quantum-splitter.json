@@ -1,0 +1,35 @@
+{
+  "type": "GenericCrafter",
+  "name": "Quantum Splitter",
+  "localizedName": "Квантовый расщепитель",
+  "description": "Расщепляет воду в квантовую жидкость.",
+  "health": 640,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 120 },
+    { "item": "lead", "amount": 100 },
+    { "item": "graphite", "amount": 80 },
+    { "item": "silicon", "amount": 90 }
+  ],
+  "category": "crafting",
+  "research": "materia-generator",
+  "hasPower": true,
+  "hasItems": false,
+  "hasLiquids": true,
+  "craftTime": 60,
+  "consumes": {
+    "power": 60,
+    "liquids": {
+      "liquids": [
+        { "liquid": "water", "amount": 0.2 }
+      ]
+    }
+  },
+  "outputLiquid": { "liquid": "quantum-fluid", "amount": 0.2 },
+  "liquidCapacity": 40,
+  "craftEffect": "bubble",
+  "updateEffect": "bubble",
+  "updateEffectChance": 0.05
+,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 12, "sine": true } ]
+}

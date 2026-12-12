@@ -1,0 +1,38 @@
+{
+  "type": "GenericCrafter",
+  "name": "Delta2 Decryptor",
+  "localizedName": "Дешифратор «Дельта-2»",
+  "description": "Взламывает архивы корпорации «Дельта-2». Расшифровывает сырые данные в читаемые записи.\n\nПеред включением просим принять присягу конфиденциальности:\n«Я обязуюсь не разглашать содержание Протокола 7-Д2». — служба безопасности Д-2",
+  "health": 1800,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 350 },
+    { "item": "lead", "amount": 300 },
+    { "item": "graphite", "amount": 220 },
+    { "item": "silicon", "amount": 280 },
+    { "item": "titanium", "amount": 200 },
+    { "item": "phase-fabric", "amount": 90 }
+  ],
+  "category": "crafting",
+  "research": "dark-matter-forge",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "craftTime": 90,
+  "consumes": {
+    "power": 320,
+    "items": {
+      "items": [
+        { "item": "delta2-data", "amount": 2 }
+      ]
+    }
+  },
+  "outputItems": [
+    { "item": "delta2-records", "amount": 1 }
+  ],
+  "itemCapacity": 20,
+  "craftEffect": "shockwave",
+  "updateEffect": "smokePuff",
+  "updateEffectChance": 0.05,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 10, "sine": true } ]
+}

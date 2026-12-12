@@ -1,0 +1,47 @@
+{
+  "type": "UnitFactory",
+  "name": "Unknown Tech Ship Factory",
+  "localizedName": "Фабрика корабля неизвестных технологий",
+  "description": "Собирает аномальный двухкорпусный корабль неизвестных технологий. Требует квантовую жидкость и самые экзотические материалы.",
+  "health": 8000,
+  "size": 6,
+  "requirements": [
+    { "item": "copper", "amount": 5000 },
+    { "item": "lead", "amount": 4500 },
+    { "item": "graphite", "amount": 3500 },
+    { "item": "silicon", "amount": 4000 },
+    { "item": "titanium", "amount": 3200 },
+    { "item": "thorium", "amount": 2400 },
+    { "item": "phase-fabric", "amount": 1200 },
+    { "item": "surge-alloy", "amount": 1600 }
+  ],
+  "category": "units",
+  "research": "nivagrud-factory",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "liquidCapacity": 120,
+  "itemCapacity": 100,
+  "consumes": {
+    "power": 1200,
+    "liquids": {
+      "liquids": [
+        { "liquid": "quantum-fluid", "amount": 0.3 }
+      ]
+    }
+  },
+  "plans": [
+    {
+      "unit": "unknown-tech-ship",
+      "time": 3000,
+      "requirements": [
+        { "item": "dark-matter", "amount": 300 },
+        { "item": "dark-energy", "amount": 250 },
+        { "item": "u-singularity", "amount": 6 },
+        { "item": "singularity", "amount": 8 },
+        { "item": "surge-alloy", "amount": 600 },
+        { "item": "phase-fabric", "amount": 400 }
+      ]
+    }
+  ]
+}

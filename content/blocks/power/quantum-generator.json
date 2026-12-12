@@ -1,0 +1,31 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "Quantum Generator",
+  "localizedName": "Квантовый генератор",
+  "description": "Извлекает энергию из затвердевшей квантовой жидкости. Вырабатывает 7000 энергии в секунду.",
+  "health": 1400,
+  "size": 3,
+  "requirements": [
+    { "item": "copper", "amount": 250 },
+    { "item": "lead", "amount": 200 },
+    { "item": "graphite", "amount": 150 },
+    { "item": "silicon", "amount": 180 },
+    { "item": "titanium", "amount": 150 },
+    { "item": "phase-fabric", "amount": 100 }
+  ],
+  "category": "power",
+  "research": "quantum-mixer",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": false,
+  "powerProduction": 7000,
+  "itemDuration": 120,
+  "consumes": {
+    "items": {
+      "items": [
+        { "item": "solid-quantum-fluid", "amount": 1 }
+      ]
+    }
+  },
+  "itemCapacity": 15
+}

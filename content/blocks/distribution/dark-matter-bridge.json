@@ -1,0 +1,19 @@
+{
+  "type": "BufferedItemBridge",
+  "name": "Dark Matter Bridge",
+  "localizedName": "Мост из антиматерии",
+  "description": "Антиматериевый мост. Мгновенно передаёт предметы на большое расстояние со сверхскоростной пропускной способностью.",
+  "health": 280,
+  "size": 1,
+  "requirements": [
+    { "item": "antimateria", "amount": 3 },
+    { "item": "titanium", "amount": 2 },
+    { "item": "silicon", "amount": 1 }
+  ],
+  "category": "distribution",
+  "research": "antimateria-conveyor",
+  "range": 14,
+  "speed": 90,
+  "bufferCapacity": 50,
+  "hasPower": false
+}

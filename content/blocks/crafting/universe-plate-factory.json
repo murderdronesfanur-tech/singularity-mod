@@ -1,0 +1,49 @@
+{
+  "type": "GenericCrafter",
+  "name": "Universe Plate Factory",
+  "localizedName": "Фабрика плит мироздания",
+  "description": "Прессует медь, свинец, торий, титан, песок, уголь и материю в квантовой жидкости, получая плиты мироздания.",
+  "health": 3400,
+  "size": 4,
+  "requirements": [
+    { "item": "copper", "amount": 900 },
+    { "item": "lead", "amount": 800 },
+    { "item": "graphite", "amount": 600 },
+    { "item": "silicon", "amount": 700 },
+    { "item": "titanium", "amount": 650 },
+    { "item": "thorium", "amount": 400 },
+    { "item": "surge-alloy", "amount": 300 }
+  ],
+  "category": "crafting",
+  "research": "dark-matter-forge",
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "itemCapacity": 60,
+  "liquidCapacity": 80,
+  "craftTime": 300,
+  "consumes": {
+    "power": 900,
+    "items": {
+      "items": [
+        { "item": "copper", "amount": 6 },
+        { "item": "lead", "amount": 4 },
+        { "item": "thorium", "amount": 3 },
+        { "item": "titanium", "amount": 5 },
+        { "item": "sand", "amount": 8 },
+        { "item": "coal", "amount": 4 },
+        { "item": "materia", "amount": 2 }
+      ]
+    },
+    "liquids": [
+      { "liquid": "quantum-fluid", "amount": 0.5 }
+    ]
+  },
+  "outputItems": [
+    { "item": "universe-plate", "amount": 1 }
+  ],
+  "craftEffect": "shockwave",
+  "updateEffect": "smokePuff",
+  "updateEffectChance": 0.05,
+  "drawer": [ { "type": "DrawDefault" }, { "type": "DrawFrames", "frames": 4, "interval": 14, "sine": true } ]
+}
