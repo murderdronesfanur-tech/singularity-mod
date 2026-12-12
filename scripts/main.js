@@ -101,3 +101,9 @@ function singularityTryApply() {
 Events.on(ClientLoadEvent, () => singularityTryApply());
 Time.run(5, () => singularityTryApply());
 Time.run(60, () => singularityTryApply());
+
+try {
+    require("menu-version");
+} catch (e) {
+    Log.err("[singularity] menu-version require error @", e);
+}
