@@ -37,8 +37,8 @@ Real in-game captures (Mindustry 160.8, no mockups):
 
 | | |
 |---|---|
-| ![Main menu](docs/previews/real-menu.jpg) | ![Gameplay](docs/previews/real-gameplay-1.jpg) |
-| ![Base](docs/previews/real-gameplay-2.jpg) | |
+| ![Main menu](docs/previews/real-menu.jpg) | ![Menu branch](docs/previews/real-branch.jpg) |
+| ![Gameplay](docs/previews/real-gameplay-1.jpg) | ![Base](docs/previews/real-gameplay-2.jpg) |
 
 ## Requirements
 
