@@ -33,11 +33,12 @@ The mod ships **44 block definitions, 12 items, 3 liquids and 8 units**, plus a 
 
 ## Screenshots
 
+Real in-game captures (Mindustry 160.8, no mockups):
+
 | | |
 |---|---|
-| ![Quantum](docs/previews/preview-quantum.jpg) | ![Turrets](docs/previews/preview-turrets.jpg) |
-| ![Fleet](docs/previews/preview-fleet.jpg) | ![Dark matter](docs/previews/preview-darkmatter-wall.jpg) |
-| ![Black hole](docs/previews/preview-blackhole.jpg) | ![Crawler](docs/previews/preview-crawler.jpg) |
+| ![Main menu](docs/previews/real-menu.jpg) | ![Gameplay](docs/previews/real-gameplay-1.jpg) |
+| ![Base](docs/previews/real-gameplay-2.jpg) | |
 
 ## Requirements
 
