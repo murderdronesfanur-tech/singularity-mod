@@ -2,7 +2,7 @@
 
 A Mindustry mod about **exotic physics**: singular reactors, antimatter and dark-matter generators, quantum logistics and inter-dimensional ships. It also rebuilds the game's main menu with a custom layout, animated background, logo animation and its own soundtrack.
 
-![Singular reactor](docs/previews/preview-reactor.jpg)
+![Gameplay preview](docs/previews/preview-gameplay.gif)
 
 ## Contents
 
@@ -24,6 +24,12 @@ The mod ships **44 block definitions, 12 items, 3 liquids and 8 units**, plus a 
 - Animated "3D" tunnel background and frame-by-frame animated logo
 - Menu soundtrack (only in the main menu, paused in game)
 - Custom mouse cursor, loading screen styling and a violet accent palette
+
+## Animated previews
+
+| | |
+|---|---|
+| ![Base showcase](docs/previews/preview-base.gif) | ![Quantum flow](docs/previews/preview-quantum-flow.gif) |
 
 ## Screenshots
 
